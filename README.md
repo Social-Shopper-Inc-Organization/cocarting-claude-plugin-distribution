@@ -1,6 +1,6 @@
 # CoCarting for Claude
 
-Pre-release: public service deployment and real-Claude acceptance are still in progress. This source repository is not a Claude directory listing and does not establish service availability.
+Pre-release: the staging HTTPS service is available for testing; provider setup and real-Claude acceptance are still in progress. This source repository is not a Claude directory listing and does not establish service availability.
 
 Manage shared shopping wishlists, preview public product links, and save selected items with CoCarting.
 
@@ -10,6 +10,6 @@ Ask Claude to show your wishlists, preview a product link, or add a selected pro
 
 - Documentation: https://claude-staging.cocarting.com/docs
 - Privacy notice: https://claude-staging.cocarting.com/docs/privacy
-- Support: https://connect.cocarting.com/contact-us/
+- Support: https://cocarting.com/contact-us/
 
-The checked-in distribution template is unconfigured: its MCP URL is empty and its license is UNLICENSED. Do not install or publish that template. A generated export replaces these settings and includes the owner-supplied LICENSE. Local preparation and validation do not establish directory acceptance, live service availability, or Claude client acceptance.
+The private source contains a distribution template with an empty MCP URL; do not install that template directly. This generated package provides its HTTPS connection settings and the owner-approved MIT LICENSE for the lightweight plugin files. The separate backend service source remains private. Local preparation and validation do not establish directory acceptance, live service availability, or Claude client acceptance.
