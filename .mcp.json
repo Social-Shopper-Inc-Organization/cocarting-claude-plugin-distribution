@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cocarting": {
+      "type": "http",
+      "url": "https://claude-staging.cocarting.com/mcp"
+    }
+  }
+}

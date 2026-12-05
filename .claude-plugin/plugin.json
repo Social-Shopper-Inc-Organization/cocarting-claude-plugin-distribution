@@ -1,0 +1,10 @@
+{
+  "name": "cocarting",
+  "version": "0.1.0",
+  "description": "Create shared shopping wishlists, preview product links and manage saved items with CoCarting.",
+  "author": {
+    "name": "CoCarting"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://claude-staging.cocarting.com/docs"
+}
