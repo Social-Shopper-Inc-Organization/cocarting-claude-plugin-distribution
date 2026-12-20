@@ -2,7 +2,7 @@
   "mcpServers": {
     "cocarting": {
       "type": "http",
-      "url": "https://claude-staging.cocarting.com/mcp"
+      "url": "https://supabase.cocarting.com/functions/v1/cocarting/mcp"
     }
   }
 }
