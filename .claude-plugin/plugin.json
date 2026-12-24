@@ -1,7 +1,7 @@
 {
   "name": "cocarting",
-  "version": "0.1.1",
-  "description": "Create shared shopping wishlists, prepare manual product links and manage saved items with CoCarting.",
+  "version": "0.1.2",
+  "description": "Create, edit and delete wishlists and items; send email invitations, change sharing visibility, and plan with CoCarting AI.",
   "author": {
     "name": "CoCarting"
   },
