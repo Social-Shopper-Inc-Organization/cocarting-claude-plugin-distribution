@@ -1,7 +1,7 @@
 {
   "name": "cocarting",
-  "version": "0.1.2",
-  "description": "Create, edit and delete wishlists and items; send email invitations, change sharing visibility, and plan with CoCarting AI.",
+  "version": "0.1.3",
+  "description": "Create, edit and delete wishlists/items; send email invitations, change sharing, plan with AI, and shop together on optional video calls.",
   "author": {
     "name": "CoCarting"
   },

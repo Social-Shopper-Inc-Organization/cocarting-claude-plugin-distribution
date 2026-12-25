@@ -1,6 +1,6 @@
 ---
 name: wishlists
-description: Read, create, edit and delete CoCarting wishlists and items, change private/public visibility, send email invitations, and open independent AI shopping and party planning. Use for the user's CoCarting account requests.
+description: Read, create, edit and delete CoCarting wishlists and items, change sharing, send email invitations, open AI planning and optional video shopping. Use for the user's CoCarting account requests.
 ---
 
 Use the connected CoCarting MCP tools for the signed-in user's requests. Open the interactive view with `open_cocarting` when useful.
@@ -14,5 +14,6 @@ Use the connected CoCarting MCP tools for the signed-in user's requests. Open th
 - For AI planning, use `open_shopping_assistant` to open the independent workspace. An optional prompt is a draft only; the user explicitly sends it. Messages and optional collection context are processed by the service's existing model providers; usage comes from the existing server subscription. Do not promise remaining usage or refunds, change quota or suggest a paid upgrade here.
 - The shared Agent can read requested accessible account context and perform authorized account actions: add products/checklist entries, update item quantities/status and save party-event details and planning state. Do not describe it as read-only or promise that it cannot write. The workspace can delete a selected planning conversation. Saving through product controls requires selection, destination review, confirmation and verified readback. If a save is uncertain, tell the user to check the destination before reselecting or retrying.
 - `assistant_connect` is app-only connection plumbing, not a send/delete/payment action. Never request, display or reuse its private ticket in chat. AI research uses the shared Agent's providers; manual link extraction and unverified product images remain paused.
+- For video shopping, open the interactive wishlist and let an owner/editor choose devices and explicitly join. Opening the panel alone captures nothing. `video_call` is app-only; never request or expose its LiveKit token. LiveKit carries enabled media to call participants; Supabase enforces membership and the existing video allowance. No call recording/transcription or AI media processing is implemented. Hang up stops local capture. Claude Web in Chrome passed camera/microphone shopping; tested Desktop camera is denied, and native mobile, physical cross-network and 30-minute cloud acceptance remain incomplete. Do not claim those clients or tests passed. Android embedded MCP Apps currently lack camera/microphone access. Suggest a supported browser when host device permission is blocked, without bypassing host/OS restrictions.
 - This connector does not place orders, make payments, transfer money or collect payment-card details. Purchased status is only a saved item status.
 - Clearly distinguish sample data from a live account whenever the result says `mode: demo`.
